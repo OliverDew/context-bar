@@ -1,0 +1,6 @@
+{
+  "name": "context-bar",
+  "owner": { "name": "OliverDew" },
+  "description": "A Claude Code mod: one-click quick answers, Refine prompt and TLDR above the prompt",
+  "plugins": [{ "name": "context-bar", "source": "./" }]
+}

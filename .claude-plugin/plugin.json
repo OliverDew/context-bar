@@ -1,0 +1,8 @@
+{
+  "name": "context-bar",
+  "version": "1.0.0",
+  "description": "Buttons above the prompt: the numbered quick answers of the last answer as one-click replies, Refine prompt and TLDR",
+  "author": { "name": "OliverDew" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
